@@ -1,4 +1,4 @@
-# Code for "Folding or not? AIGC as a cognitive bridge in information-epidemic coupled dynamics"
+# Code for a paper named "Folding or not? AIGC ……"
 
 ## Overview
 
