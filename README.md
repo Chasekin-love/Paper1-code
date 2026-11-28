@@ -115,4 +115,7 @@ Code is released under the MIT License (see `LICENSE`). The numerical data in
 `data/` are released under the Creative Commons Attribution 4.0 International
 license (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
 
+## Contact
+
+Corresponding author: He Huang (huanghe_2018@126.com).
 
